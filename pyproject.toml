@@ -8,12 +8,12 @@ authors = [
 ]
 requires-python = ">=3.15"
 dependencies = [
-    "pygit2>=1.21.0",
+    "dulwich>=1.2.22",
     "typer>=0.29.3",
 ]
 
-# [project.scripts]
-# tkit = "tkit:main"
+[project.scripts]
+tkit = "tkit.main:app"
 
 [build-system]
 requires = ["uv_build>=0.13.6,<0.14.0"]
